@@ -1,0 +1,14 @@
+12/05/23 09.00 - Pesan dan panggilan dienkripsi secara end-to-end. Tidak seorang pun di luar chat ini yang dapat membaca atau mendengarkannya.
+12/05/23 09.01 - Sari membuat grup "Arisan Kos Melati"
+12/05/23 09.02 - Sari menambahkan Dimas
+12/05/23 10.05 - Sari: Halo semua!
+12/05/23 21.15 - Dimas: Daftar belanja:
+- gula 2 kg
+- kopi
+
+jangan lupa ya
+13/05/23 06.12 - Sari: <Media tidak disertakan>
+13/05/23 06.13 - Dimas: Pesan ini telah dihapus
+13/05/23 06.14 - Sari: Rapat jam 7.30 ya <Pesan ini diedit>
+13/05/23 06.15 - Dimas: aku keluar dulu, nanti balik lagi
+13/05/23 07.00 - Dimas keluar
