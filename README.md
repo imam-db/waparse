@@ -1,5 +1,7 @@
 # waparse
 
+[![CI](https://github.com/imam-db/waparse/actions/workflows/ci.yml/badge.svg)](https://github.com/imam-db/waparse/actions/workflows/ci.yml)
+
 Parse WhatsApp chat exports (`.txt`, or the `.zip` that holds one) into clean records: timestamp, author, text, and kind. Works with Android and iPhone exports, 12- and 24-hour clocks, and Indonesian-locale exports (`21.15.03`, `<Media tidak disertakan>`) that other parsers trip over. Zero dependencies, Python 3.10+, and your chats never leave your machine.
 
 [English](#english) · [Bahasa Indonesia](#bahasa-indonesia)

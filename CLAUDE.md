@@ -7,6 +7,7 @@ Library Python kecil untuk membaca ekspor chat WhatsApp (`.txt` atau `.zip`) men
 - `uv run pytest` — tes tabel, fixture, property test `hypothesis`, dan doctest di `src/`
 - `uv run ruff check` dan `uv run ruff format --check` — lint dan format
 - `uv build` — membuat sdist dan wheel di `dist/`
+- CI: `.github/workflows/ci.yml` menjalankan lint, tes (Python 3.10–3.13), dan build di setiap push ke `main` dan PR
 
 ## Struktur
 

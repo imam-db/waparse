@@ -4,6 +4,7 @@ Semua perubahan penting dicatat di sini. Format mengikuti [Keep a Changelog](htt
 
 | Tanggal | Versi / PR | Perubahan | Spesifikasi / ADR |
 | --- | --- | --- | --- |
+| 2026-12-15 | — | CI GitHub Actions: lint, tes Python 3.10–3.13, build | — |
 | 2026-12-15 | — | Repo GitHub privat `imam-db/waparse`; status di roadmap | — |
 | 2026-12-15 | 0.1.0 (belum dirilis) | Versi pertama: `parse`, `parse_file` (.txt/.zip), `detect_format`, `to_dicts`, `to_csv` | [v0.1](docs/specs/v0.1.md), [0001](docs/adr/0001-python-dulu-port-js-menyusul.md), [0002](docs/adr/0002-tanpa-dependensi-runtime.md), [0003](docs/adr/0003-lisensi-mit.md) |
 
@@ -18,4 +19,5 @@ Semua perubahan penting dicatat di sini. Format mengikuti [Keep a Changelog](htt
 - `detect_format(text)`: platform, urutan tanggal beserta alasannya, jam, pemisah jam, jumlah baris bercap waktu.
 - `to_dicts` (cap waktu ISO 8601, siap untuk pandas) dan `to_csv` (string, path dengan BOM UTF-8 untuk Excel, atau objek file).
 - Fixture chat rekaan untuk tiap varian, tes tabel, tes ZIP, property test `hypothesis` (round trip empat format, tidak pernah melempar, invarian), dan doctest. Kasus dari tes parser Scrollback ikut dipindahkan.
+- CI GitHub Actions (`.github/workflows/ci.yml`, sama seperti indoparse): `ruff check` dan `ruff format --check`, `pytest` di Python 3.10–3.13, dan `uv build`, di setiap push ke `main` dan PR. Lencana CI di README.
 - Dokumentasi: README dwibahasa, spesifikasi v0.1, ADR 0001–0003 (Python dulu, tanpa dependensi, MIT), roadmap, peta dokumen, `CLAUDE.md`.
