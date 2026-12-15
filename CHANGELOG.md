@@ -8,9 +8,11 @@ Semua perubahan penting dicatat di sini. Format mengikuti [Keep a Changelog](htt
 | 2026-12-15 | — | Repo dibuat publik (CI di repo privat tidak berjalan); CI lulus semua job | — |
 | 2026-12-15 | — | CI GitHub Actions: lint, tes Python 3.10–3.13, build | — |
 | 2026-12-15 | — | Repo GitHub privat `imam-db/waparse`; status di roadmap | — |
-| 2026-12-15 | 0.1.0 (belum dirilis) | Versi pertama: `parse`, `parse_file` (.txt/.zip), `detect_format`, `to_dicts`, `to_csv` | [v0.1](docs/specs/v0.1.md), [0001](docs/adr/0001-python-dulu-port-js-menyusul.md), [0002](docs/adr/0002-tanpa-dependensi-runtime.md), [0003](docs/adr/0003-lisensi-mit.md) |
+| 2026-12-15 | 0.1.0 | Rilis pertama (tag `v0.1.0`, PyPI): `parse`, `parse_file` (.txt/.zip), `detect_format`, `to_dicts`, `to_csv` | [v0.1](docs/specs/v0.1.md), [0001](docs/adr/0001-python-dulu-port-js-menyusul.md), [0002](docs/adr/0002-tanpa-dependensi-runtime.md), [0003](docs/adr/0003-lisensi-mit.md) |
 
-## [0.1.0] - belum dirilis
+## [0.1.0] - 2026-12-15
+
+Rilis pertama, tag `v0.1.0`, diterbitkan ke PyPI lewat workflow Release.
 
 ### Ditambah
 

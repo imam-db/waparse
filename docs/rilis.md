@@ -28,7 +28,7 @@ Rilis diterbitkan otomatis oleh `.github/workflows/release.yml` saat tag `vX.Y.Z
 ## Pengaturan awal (sekali saja)
 
 - [x] Environment GitHub `pypi` di repo (Settings → Environments), dibuat 2026-12-15.
-- [ ] **Pending publisher di PyPI**, dilakukan pemilik sendiri di https://pypi.org/manage/account/publishing/ (bagian "Add a new pending publisher" → GitHub), dengan nilai persis:
+- [x] **Pending publisher di PyPI** (ditambahkan 2026-12-15), dilakukan pemilik sendiri di https://pypi.org/manage/account/publishing/ (bagian "Add a new pending publisher" → GitHub), dengan nilai persis:
   - PyPI Project Name: `waparse`
   - Owner: `imam-db`
   - Repository name: `waparse`
