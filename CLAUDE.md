@@ -7,6 +7,7 @@ Library Python kecil untuk membaca ekspor chat WhatsApp (`.txt` atau `.zip`) men
 - `uv run pytest` — tes tabel, fixture, property test `hypothesis`, dan doctest di `src/`
 - `uv run ruff check` dan `uv run ruff format --check` — lint dan format
 - `uv build` — membuat sdist dan wheel di `dist/`
+- Rilis: `.github/workflows/release.yml` membangun dan menerbitkan ke PyPI saat tag `vX.Y.Z` di-push
 - CI: `.github/workflows/ci.yml` menjalankan lint, tes (Python 3.10–3.13), dan build di setiap push ke `main` dan PR
 
 ## Struktur
@@ -31,5 +32,5 @@ Library Python kecil untuk membaca ekspor chat WhatsApp (`.txt` atau `.zip`) men
 - Keputusan yang sulit diubah dicatat sebagai ADR baru di `docs/adr/` (ADR yang diterima tidak diubah; buat yang baru dan tandai yang lama "Digantikan oleh NNNN").
 - Fitur menengah ke atas punya spesifikasi di `docs/specs/` sebelum dikerjakan; status di `docs/roadmap.md`.
 - Bahasa dokumen: Indonesia, kecuali `README.md` yang dwibahasa (Inggris lalu Indonesia). Pesan error dan docstring kode dalam bahasa Inggris. Peta dokumen: `docs/README.md`.
-- Repo: github.com/imam-db/waparse (publik). Merilis ke PyPI hanya setelah pemilik setuju.
+- Repo: github.com/imam-db/waparse (publik). Rilis lewat tag `vX.Y.Z` (lihat `docs/rilis.md`, ADR 0004); membuat tag rilis hanya setelah pemilik setuju.
 - Commit tanpa baris `Co-Authored-By: Claude` (permintaan pemilik).

@@ -4,6 +4,7 @@ Semua perubahan penting dicatat di sini. Format mengikuti [Keep a Changelog](htt
 
 | Tanggal | Versi / PR | Perubahan | Spesifikasi / ADR |
 | --- | --- | --- | --- |
+| 2026-12-15 | — | Workflow rilis PyPI (Trusted Publishing), environment `pypi`, `docs/rilis.md` | [0004](docs/adr/0004-rilis-pypi-trusted-publishing.md) |
 | 2026-12-15 | — | Repo dibuat publik (CI di repo privat tidak berjalan); CI lulus semua job | — |
 | 2026-12-15 | — | CI GitHub Actions: lint, tes Python 3.10–3.13, build | — |
 | 2026-12-15 | — | Repo GitHub privat `imam-db/waparse`; status di roadmap | — |
@@ -21,4 +22,5 @@ Semua perubahan penting dicatat di sini. Format mengikuti [Keep a Changelog](htt
 - `to_dicts` (cap waktu ISO 8601, siap untuk pandas) dan `to_csv` (string, path dengan BOM UTF-8 untuk Excel, atau objek file).
 - Fixture chat rekaan untuk tiap varian, tes tabel, tes ZIP, property test `hypothesis` (round trip empat format, tidak pernah melempar, invarian), dan doctest. Kasus dari tes parser Scrollback ikut dipindahkan.
 - CI GitHub Actions (`.github/workflows/ci.yml`, sama seperti indoparse): `ruff check` dan `ruff format --check`, `pytest` di Python 3.10–3.13, dan `uv build`, di setiap push ke `main` dan PR. Lencana CI di README.
+- Workflow rilis (`.github/workflows/release.yml`): saat tag `vX.Y.Z` di-push, cek tag sama dengan versi, lint, tes, build, lalu terbit ke PyPI lewat Trusted Publishing tanpa token ([ADR 0004](docs/adr/0004-rilis-pypi-trusted-publishing.md)). Environment GitHub `pypi` sudah dibuat; langkah rilis dan pengaturan pending publisher di `docs/rilis.md`.
 - Dokumentasi: README dwibahasa, spesifikasi v0.1, ADR 0001–0003 (Python dulu, tanpa dependensi, MIT), roadmap, peta dokumen, `CLAUDE.md`.

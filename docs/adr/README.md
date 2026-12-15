@@ -11,3 +11,4 @@ Aturan:
 | [0001](0001-python-dulu-port-js-menyusul.md) | Python dulu, port JavaScript/TypeScript menyusul | Diterima |
 | [0002](0002-tanpa-dependensi-runtime.md) | Tanpa dependensi runtime (tidak memakai indoparse) | Diterima |
 | [0003](0003-lisensi-mit.md) | Lisensi MIT | Diterima |
+| [0004](0004-rilis-pypi-trusted-publishing.md) | Rilis ke PyPI lewat Trusted Publishing | Diterima |

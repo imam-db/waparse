@@ -9,6 +9,7 @@
 | [`adr/`](adr/README.md) | **Kenapa** keputusan besar diambil (bahasa, dependensi, lisensi) |
 | [`specs/`](specs/) | Rincian teknis fitur: tujuan, desain, tes, kriteria selesai. Ditulis sebelum implementasi |
 | [`roadmap.md`](roadmap.md) | Rencana dan status fitur |
+| [`rilis.md`](rilis.md) | Langkah merilis versi baru ke PyPI |
 | [`../CLAUDE.md`](../CLAUDE.md) | Aturan kerja untuk asisten AI di repo ini |
 
 ## Alur kerja
