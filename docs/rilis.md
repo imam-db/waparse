@@ -21,6 +21,8 @@ Rilis diterbitkan otomatis oleh `.github/workflows/release.yml` saat tag `vX.Y.Z
 
 ## Bila gagal
 
+- **Job publish gagal tapi build lulus**: setelah penyebabnya diperbaiki, jalankan ulang job yang gagal saja (`gh run rerun <id> --failed`); tag tidak perlu dibuat ulang.
+
 - **Tag tidak sama dengan versi**: hapus tag (`git push --delete origin vX.Y.Z`, `git tag -d vX.Y.Z`), perbaiki versi, ulangi.
 - **Ditolak PyPI (Trusted Publishing)**: periksa publisher di https://pypi.org/manage/project/waparse/settings/publishing/: owner `imam-db`, repo `waparse`, workflow `release.yml`, environment `pypi`.
 - **Versi yang salah sudah terbit**: versi di PyPI tidak bisa ditimpa. Terbitkan versi patch baru, dan *yank* versi yang salah di PyPI bila perlu.
@@ -28,7 +30,7 @@ Rilis diterbitkan otomatis oleh `.github/workflows/release.yml` saat tag `vX.Y.Z
 ## Pengaturan awal (sekali saja)
 
 - [x] Environment GitHub `pypi` di repo (Settings → Environments), dibuat 2026-12-15.
-- [x] **Pending publisher di PyPI** (ditambahkan 2026-12-15), dilakukan pemilik sendiri di https://pypi.org/manage/account/publishing/ (bagian "Add a new pending publisher" → GitHub), dengan nilai persis:
+- [ ] **Pending publisher di PyPI** (ditambahkan 2026-12-15, tapi rilis 0.1.0 ditolak `invalid-publisher`: periksa ulang), dilakukan pemilik sendiri di https://pypi.org/manage/account/publishing/ (bagian "Add a new pending publisher" → GitHub), dengan nilai persis:
   - PyPI Project Name: `waparse`
   - Owner: `imam-db`
   - Repository name: `waparse`
