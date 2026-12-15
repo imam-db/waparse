@@ -31,5 +31,5 @@ Library Python kecil untuk membaca ekspor chat WhatsApp (`.txt` atau `.zip`) men
 - Keputusan yang sulit diubah dicatat sebagai ADR baru di `docs/adr/` (ADR yang diterima tidak diubah; buat yang baru dan tandai yang lama "Digantikan oleh NNNN").
 - Fitur menengah ke atas punya spesifikasi di `docs/specs/` sebelum dikerjakan; status di `docs/roadmap.md`.
 - Bahasa dokumen: Indonesia, kecuali `README.md` yang dwibahasa (Inggris lalu Indonesia). Pesan error dan docstring kode dalam bahasa Inggris. Peta dokumen: `docs/README.md`.
-- Membuat repo GitHub, membuatnya publik, menambah CI, dan merilis ke PyPI hanya setelah pemilik setuju.
+- Repo: github.com/imam-db/waparse (publik). Merilis ke PyPI hanya setelah pemilik setuju.
 - Commit tanpa baris `Co-Authored-By: Claude` (permintaan pemilik).
